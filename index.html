@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Yuki Mohammad's personal portfolio website. Aspiring Web Developer and 2nd-year BSIT student at ZPPSU."
+  >
+  <title>Yuki Mohammad | Aspiring Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb bg-orb--one" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#home">
+          <span class="brand__mark">YM</span>
+          <span class="brand__text">Yuki Mohammad</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="nav-menu">
+          <div class="nav-links">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#contact">Contact</a>
+          </div>
+
+          <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode">
+            <span class="theme-toggle__track">
+              <span class="theme-toggle__thumb">
+                <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v2.2M12 18.8V21M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M3 12h2.2M18.8 12H21M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56M12 16.2A4.2 4.2 0 1 0 12 7.8a4.2 4.2 0 0 0 0 8.4Z"></path>
+                </svg>
+                <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.2 14.8A8.5 8.5 0 1 1 9.2 3.8a7 7 0 0 0 11 11Z"></path>
+                </svg>
+              </span>
+            </span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal="up">
+          <span class="section-kicker">Junior Developer Portfolio</span>
+
+          <h1 class="hero__title">
+            Yuki Mohammad
+            <span class="verified-badge" aria-label="Verified profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="currentColor"></circle>
+                <path d="M16.85 8.95 10.65 15.15 7.5 12" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+              </svg>
+            </span>
+          </h1>
+
+          <p class="hero__typing-line">
+            <span class="hero__typing-text" data-phrases='["Aspiring Web Developer","IT Student @ ZPPSU"]'></span>
+          </p>
+
+          <p class="hero__description">
+            A 2nd-year BSIT (Bachelor of Science in Information Technology) student at ZPPSU with a growing
+            passion for building clean interfaces, responsive layouts, and practical web systems that feel polished and professional.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">View My Work</a>
+            <a class="button button--secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero__stats">
+            <article class="info-card">
+              <strong>Focus Area</strong>
+              <span>Modern frontend interfaces with practical usability.</span>
+            </article>
+            <article class="info-card">
+              <strong>Current Track</strong>
+              <span>2nd-year BSIT student learning through real project building.</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal="up">
+          <div class="portrait-frame">
+            <div class="portrait-frame__glow" aria-hidden="true"></div>
+            <div class="portrait-frame__ring" aria-hidden="true"></div>
+            <img class="portrait-frame__image" src="imagepfp1.png" alt="Portrait of Yuki Mohammad">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-heading" data-reveal="up">
+          <span class="section-kicker">About</span>
+          <h2>Building a strong web foundation through design awareness and hands-on development.</h2>
+          <p>
+            I'm Yuki Mohammad, a 2nd-year BSIT student at ZPPSU. I enjoy learning by creating projects that
+            combine structured code, user-friendly layout decisions, and a refined visual presentation suited for professional opportunities.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="surface-card" data-reveal="up">
+            <h3>Background</h3>
+            <p>
+              My work focuses on responsive page structure, thoughtful user experience, and turning classroom learning
+              into practical web solutions that look clean on desktop, tablet, and mobile screens.
+            </p>
+          </article>
+
+          <article class="surface-card" data-reveal="up">
+            <h3>Tech Stack</h3>
+            <div class="pill-grid" aria-label="Tech stack">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">PHP</span>
+              <span class="pill">MySQL</span>
+              <span class="pill">UI/UX Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-heading" data-reveal="up">
+          <span class="section-kicker">Projects</span>
+          <h2>Selected work that reflects practical skills and clean execution.</h2>
+          <p>
+            These projects highlight my interest in useful systems, premium-looking interfaces, and frontend work that feels carefully considered.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-reveal="up">
+            <div class="project-card__media project-card__media--portal">
+              <span class="project-card__badge">Featured</span>
+              <div class="project-preview project-preview--portal"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Full-Stack</span>
+                <span>CRUD System</span>
+              </div>
+              <h3>Student Information Portal</h3>
+              <p>Full-stack CRUD application with automated SMTP email notifications and file uploading.</p>
+              <div class="project-card__tags">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>SMTP</span>
+                <span>Uploads</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="button button--primary button--small" href="http://yukimohammad.unaux.com" target="_blank" rel="noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal="up">
+            <div class="project-card__media project-card__media--commerce">
+              <div class="project-preview project-preview--commerce"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Frontend</span>
+                <span>E-Commerce</span>
+              </div>
+              <h3>E-Commerce App</h3>
+              <p>A modern shopping interface featuring a clean product grid, strong hierarchy, and a smooth checkout-focused browsing flow.</p>
+              <div class="project-card__tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="button button--secondary button--small" href="#contact">Ask About It</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal="up">
+            <div class="project-card__media project-card__media--weather">
+              <div class="project-preview project-preview--weather"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>API</span>
+                <span>Dashboard</span>
+              </div>
+              <h3>Weather Dashboard</h3>
+              <p>A real-time weather dashboard concept that organizes forecast data clearly with a crisp layout and fast status scanning.</p>
+              <div class="project-card__tags">
+                <span>API</span>
+                <span>JavaScript</span>
+                <span>Data UI</span>
+              </div>
+              <div class="project-card__actions">
+                <a class="button button--secondary button--small" href="#contact">Contact Me</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal="up">
+          <span class="section-kicker">Contact</span>
+          <h2>Open to internships, collaborations, and junior developer opportunities.</h2>
+          <p>
+            If you'd like to discuss a project, internship, or web development role, feel free to reach out.
+          </p>
+
+          <a class="contact-email" href="mailto:ynelsuero@gmail.com">ynelsuero@gmail.com</a>
+
+          <div class="contact-panels">
+            <article class="surface-card">
+              <h3>Education</h3>
+              <p>2nd-year BSIT (Bachelor of Science in Information Technology) student at ZPPSU.</p>
+            </article>
+            <article class="surface-card">
+              <h3>Goal</h3>
+              <p>To grow through meaningful frontend and web development work in a professional environment.</p>
+            </article>
+          </div>
+        </div>
+
+        <form class="contact-form surface-card" id="contact-form" data-reveal="up" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Your email address" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button class="button button--primary button--full" type="submit">Send Message</button>
+          <p class="form-note" id="form-note" aria-live="polite">
+            Submitting this form opens your email app with the message pre-filled.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Yuki M. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
